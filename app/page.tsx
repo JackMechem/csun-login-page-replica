@@ -1,65 +1,124 @@
 import Image from "next/image";
 
 export default function Home() {
-  return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
-  );
+	return (
+		<div className="flex justify-center">
+			<Image
+				width={10}
+				height={500}
+				alt="background"
+				src={"https://shibboleth.csun.edu/idp/images/body_bg_jet.jpg"}
+				className="w-full h-[500px] absolute top-0 z-[-1]"
+			/>
+			<div className="bg-white w-[960px] h-[500px] mt-0">
+				<div className="h-auto w-full flex justify-between">
+					<Image
+						width={900}
+						height={60}
+						alt="csun logo"
+						src={"https://shibboleth.csun.edu/idp/images/csun_208_56.png"}
+						className="h-[56px] w-auto ml-[10px] mt-[14px]"
+					/>
+					<div className="mr-[15px] mt-[10px] flex flex-col gap-[5px]">
+						<div className="text-gray-700 text-[11px]">
+							Skip Nav | Accessibility | Calendar | Directory | A to Z | Webmail
+						</div>
+						<div className="self-end">
+							<input className="mr-[5px]" />
+							<button className="py-0 font-[400]">Submit</button>
+						</div>
+					</div>
+				</div>
+				<div className="bg-[#d00a2d] mt-[20px] h-[40px] px-[35px] text-white flex items-center justify-evenly font-semibold text-[16px]">
+					<p>IT Help Center</p>
+					<div className="bg-slate-400 w-[1px] h-[60%]" />
+					<p>IT Services</p>
+					<div className="bg-slate-400 w-[1px] h-[60%]" />
+					<p>Training</p>
+					<div className="bg-slate-400 w-[1px] h-[60%]" />
+					<p>IT Policies</p>
+					<div className="bg-slate-400 w-[1px] h-[60%]" />
+					<p>Information Security</p>
+					<div className="bg-slate-400 w-[1px] h-[60%]" />
+					<p>About IT</p>
+				</div>
+				<div className="flex px-[10px] pt-[20px] gap-[20px]">
+					<div className="w-auto grow flex-1">
+						<h2 className="font-semibold text-gray-800 leading-none mt-0 mb-[6px] text-[22px]">
+							Navigation
+						</h2>
+						<div className="w-full h-[6px] bg-slate-800 mb-[15px] " />
+						<a className="text-[15px] text-[#781f1f] underline">
+							Forgot My Password
+						</a>
+						<br />
+						<a className="text-[15px] text-[#781f1f] underline">
+							Forgot My User ID
+						</a>
+					</div>
+					<div className="w-[49%] flex flex-col">
+						<h2 className="font-semibold text-gray-800 leading-none mt-0 mb-[6px] text-[22px]">
+							Login
+						</h2>
+						<div className="w-full h-[6px] bg-slate-800 mb-[15px]" />
+						<p className="text-[13px] leading-[160%] tracking-[0.2px] mt-0 mb-0">
+							Enter your user ID and password. New applicants should enter the
+							email address and temporary password that you received from the
+							University.
+						</p>
+						<p className="text-[13px] leading-[160%] tracking-[0.2px] italic mt-[25px] mb-0">
+							For increased security, your connection will expire after 27
+							minutes of inactivity.
+						</p>
+						<div className="flex flex-col px-[95px] gap-[20px] mt-[40px]">
+							<div className="m-0 flex gap-[10px] w-full justify-between items-center">
+								<p className="m-0 text-[13px] pl-[13px]">User ID:</p>
+								<input className="w-[190px]" />
+							</div>
+							<div className="m-0 flex gap-[10px] w-full justify-between items-center">
+								<p className="m-0 text-[13px]">Password:</p>
+								<input className="w-[190px]" />
+							</div>
+						</div>
+						<div className="bg-[#990000] self-center mt-[40px] border border-black px-[1px] w-fit shrink text-gray-100 text-[13px] font-semibold px-[1px] py-[5px]">
+							Login
+						</div>
+					</div>
+					<div className="w-auto grow flex-1">
+						<h2 className="font-semibold text-gray-800 leading-none mt-0 mb-[6px] text-[22px]">
+							Need Help?
+						</h2>
+						<div className="w-full h-[6px] bg-slate-800 mb-[15px]" />
+						<p className="text-[15px] m-0">CSUN Users</p>
+						<a className="text-[15px] text-[#781f1f] underline">
+							IT Help Center
+						</a>
+						<p className="mt-[25px] text-[15px] m-0">
+							Chancellor&apos;s Office Users
+						</p>
+						<a className="text-[15px] text-[#781f1f] underline mb-[25px]">
+							CSU IT Support
+						</a>
+					</div>
+				</div>
+				<div className="w-full flex flex-col items-center mt-[30px]">
+					<div className="flex gap-[20px] text-[13px]">
+						<p className="text-gray-500 underline">
+							<a>California State University</a>
+						</p>
+						<p className="text-gray-500 underline">
+							<a>Terms and Conditions for Use</a>
+						</p>
+						<p className="text-gray-500 underline">
+							<a>Emergency Information</a>
+						</p>
+					</div>
+					<p className="p-0 m-0 text-[12px]">
+						California State University, Northridge, 18111 Nordhoff Street,
+						Northridge, CA 91330 / Phone: 818-677-1200
+					</p>
+				</div>
+			</div>
+		</div>
+	);
 }
