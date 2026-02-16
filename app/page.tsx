@@ -117,6 +117,9 @@ export default function Home() {
 						California State University, Northridge, 18111 Nordhoff Street,
 						Northridge, CA 91330 / Phone: 818-677-1200
 					</p>
+					<p className="p-0 m-0 text-[12px] text-gray-500 mt-[10px]">
+						© 2010 CSU Northridge
+					</p>
 				</div>
 			</div>
 		</div>
